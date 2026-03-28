@@ -1,0 +1,17 @@
+[package]
+name = "gce-py"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "gce_py"
+crate-type = ["rlib"]
+
+[dependencies]
+anyhow.workspace = true
+gce-harness = { path = "../gce-harness" }
+pyo3.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,19 @@
+updates: 50
+batch_size: 1
+lr: 0.05
+temperature: 1.0
+finite_diff_eps: 0.001
+min_step_size: 0.000001
+max_step_size: 1.0
+initial_step_size: 0.05
+objective_weights:
+  w_e: 1.0
+  w_c: 0.2
+  w_l: 0.5
+  w_r: 0.2
+  w_m: 0.1
+move_rate_band:
+  min: 0.0
+  max: 0.0
+mode: canonical
+scheduler_gamma: 0.99

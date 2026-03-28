@@ -1,0 +1,18 @@
+[package]
+name = "gce-bench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+gce-core = { path = "../gce-core" }
+gce-harness = { path = "../gce-harness" }
+nalgebra.workspace = true
+postcard.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+
+[[bench]]
+name = "micro_bench"
+harness = false

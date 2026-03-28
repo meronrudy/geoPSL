@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "simple_tet_v1",
+  "version": "1.0",
+  "seed_root": 123456789,
+  "mesh": {
+    "vertices": [
+      [0.0, 0.0, 0.0],
+      [1.0, 0.0, 0.0],
+      [0.0, 1.0, 0.0],
+      [0.0, 0.0, 1.0]
+    ],
+    "indices": [[0, 1, 2, 3]]
+  },
+  "targets": {
+    "target_volume": 0.5
+  },
+  "constraints": [
+    {
+      "name": "positive_volume",
+      "weight": 1000.0,
+      "params": {}
+    }
+  ],
+  "initial_state": null
+}

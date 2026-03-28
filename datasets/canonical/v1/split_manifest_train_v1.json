@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "split_manifest_train_v1",
+  "description": "Deterministic single-scenario split manifest for canonical train/eval smoke runs.",
+  "train": ["simple_tet_v1"],
+  "val": ["simple_tet_v1"],
+  "test": ["simple_tet_v1"],
+  "split_manifest_hash": "split_v1"
+}
